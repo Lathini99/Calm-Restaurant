@@ -1,0 +1,215 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Hide scrollbar for Chrome, Safari, and Opera */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for IE, Edge, and Firefox */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+html {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+
+@layer base {
+  * {
+    /* @apply border-border; */
+    /* overflow: hidden; */
+  }
+
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 222.2 84% 4.9%;
+    --primary: 222.2 47.4% 11.2%;
+    --primary-foreground: 210 40% 98%;
+    --secondary: 210 40% 96.1%;
+    --secondary-foreground: 222.2 47.4% 11.2%;
+    --muted: 210 40% 96.1%;
+    --muted-foreground: 215.4 16.3% 46.9%;
+    --accent: 210 40% 96.1%;
+    --accent-foreground: 222.2 47.4% 11.2%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+    --input: 214.3 31.8% 91.4%;
+    --ring: 222.2 84% 4.9%;
+    --radius: 0.5rem;
+    --chart-1: 12 76% 61%;
+    --chart-2: 173 58% 39%;
+    --chart-3: 197 37% 24%;
+    --chart-4: 43 74% 66%;
+    --chart-5: 27 87% 67%;
+  }
+}
+
+@font-face {
+  font-family: "Roboto";
+  src: url('./assets/fonts//Roboto-Bold.ttf')format("truetype");
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter-Regular";
+  src: url('./assets/fonts/Inter-Regular.otf')format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter-Medium";
+  src: url('./assets/fonts/Inter-Medium.otf')format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter-Semibold";
+  src: url('./assets/fonts/Inter-SemiBold.otf')format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter-Bold";
+  src: url('./assets/fonts/Inter-Bold.otf')format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Hide scrollbar for Chrome, Safari, and Opera */
+html::-webkit-scrollbar {
+  display: none;
+}
+
+/* Hide scrollbar for Firefox */
+html {
+  scrollbar-width: none;
+  /* Firefox */
+}
+
+/* Hide scrollbar for IE, Edge */
+body {
+  -ms-overflow-style: none;
+  /* IE and Edge */
+}
+
+/* Tooltip styling */
+.tooltip-with-arrow {
+  background-color: white !important;
+  color: black !important;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+  border-radius: 4px;
+  padding: 8px;
+  font-size: 14px;
+  position: relative;
+  opacity: 1;
+  z-index: 10000 !important; /* Increased z-index */
+}
+
+/* Arrow styling */
+.tooltip-with-arrow::after {
+  content: "";
+  position: absolute;
+  bottom: -8px; /* Positioned at the bottom of the tooltip */
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 8px;
+  border-style: solid;
+  border-color: white transparent transparent transparent;
+  z-index: 10008; /* Arrow with increased z-index */
+}
+
+/* Tooltip text styling */
+.tooltip-with-arrow p {
+  margin: 0;
+  color: black !important;
+}
+
+/* Tooltip header styling */
+.tooltip-with-arrow h4 {
+  margin: 0;
+  color: black !important;
+}
+
+
+.custom-quill-editor {
+  border: 1px solid #ccc; /* Full border */
+  border-radius: 0px;
+  padding: 0; /* Remove internal padding */
+  margin-bottom: 10px;
+  display: flex;
+  flex-direction: column;
+  justify-content: stretch;
+  height: 250px; /* Set a fixed height for the entire editor */
+}
+
+.custom-quill-editor .ql-container {
+  flex: 1; /* Ensures the container takes up available space */
+  height: 100%; /* Make sure it stretches fully within the parent */
+  overflow-y: auto;
+  border: none;
+}
+
+.custom-quill-editor .ql-editor {
+  padding: 10px;
+  min-height: 100%; /* Ensure the editor takes up full height */
+  overflow-y: auto;
+}
+
+.custom-quill-editor .ql-toolbar {
+  border-bottom: 1px solid #ccc; /* Ensure toolbar has bottom border */
+}
+
+/* Additional rule to ensure bottom border is visible */
+.custom-quill-editor .ql-container.ql-snow {
+  border-bottom-left-radius: 0px;
+  border-bottom-right-radius: 0px;
+}
+
+
+.fixed-button {
+  position: fixed;
+  left: 270px; /* Distance from the left of the viewport */
+  bottom: 150px; /* Distance from the bottom */
+  z-index: 50; /* Ensure it's on top of other content */
+}
+
+/* Disable Edge's built-in password toggle */
+input[type="password"]::-ms-reveal {
+  display: none;
+}
+
+/* Disable Edge's built-in clear button */
+input[type="password"]::-ms-clear {
+  display: none;
+}
+
+.underline {
+  display: inline-block; /* Ensure the element behaves like a block to apply padding and borders correctly */
+  border-bottom: 1px solid #000; /* Set the underline color and thickness */
+  padding-bottom: 3px; /* Adjust the distance between the text and the underline */
+}
+
